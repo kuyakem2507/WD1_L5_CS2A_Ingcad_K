@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>User List | WD1-L5</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div class="container wide">
+  <h1>List of Registered Users</h1>
+  <p>Welcome, <span id="welcomeUser"></span>!</p>
+
+  <!-- Table will be filled by JS using Array/Objects -->
+  <table>
+    <thead>
+      <tr><th>#</th><th>Name</th><th>Email</th><th>Action</th></tr>
+    </thead>
+    <tbody id="userList"></tbody>
+  </table>
+
+  <button onclick="logout()">Logout</button>
+  <p><a href="register.html">+ Register New User</a></p>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
